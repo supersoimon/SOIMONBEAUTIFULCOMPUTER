@@ -1,0 +1,5 @@
+Part,Type,Quantity,Unit price (USD),Line total (USD),Link,Vendor,Funding,Notes
+JLCPCB PCB,PCB,1,130.00,130.00,https://cart.jlcpcb.com/shopcart/cart,JLCPCB,Grant,
+JLCPCB Assembly,PCB,1,250.00,250.00,https://cart.jlcpcb.com/shopcart/cart,JLCPCB,Grant,
+JLCPCB Shipping,Shipping,1,30.00,30.00,https://cart.jlcpcb.com/shopcart/cart,JLCPCB,Grant,
+Total,,,,410.00,,,,
