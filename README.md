@@ -1,5 +1,5 @@
 # SOIMONBEAUTIFULCOMPUTER
-Soimonbeautifulcomputer (SBC), is a single-board computer based off of the Allwinner H3 chip, with 4gbit RAM and USB-C, Ethernet, and USB-A connectivity.
+Soimonbeautifulcomputer (SBC), is a single-board computer based off of the Allwinner H3 chip, with 4gbit RAM and USB-C, Ethernet, and USB-A connectivity. <br>
 <img width="382" height="275" alt="Screenshot 2026-11-27 150641" src="https://github.com/user-attachments/assets/1f6481ff-ee54-41a2-8d79-0d730357ef7a" />
 
 # Inspiration
